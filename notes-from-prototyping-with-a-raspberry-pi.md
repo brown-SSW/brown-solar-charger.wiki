@@ -38,6 +38,7 @@ make mosquitto auto start: `sudo systemctl enable mosquitto.service`
 
 `mosquitto_pub -h localhost -t "inTopic" -m "hi"`
 
+sudo apt install sqlite3
 
 
 
