@@ -40,6 +40,20 @@ make mosquitto auto start: `sudo systemctl enable mosquitto.service`
 
 sudo apt install sqlite3
 
+sqlite> create table data (time text, vala integer,valb real);
+
+insert into data (time,vala,valb) values (datetime('now'),14,1.2345);
+
+select * from data;
+
+.exit
+
+sudo apt instal python3-pip
+
+pip3 install paho-mqtt
+
+pip3 install flask
+
 
 
 
