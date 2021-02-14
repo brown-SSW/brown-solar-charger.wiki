@@ -1,3 +1,4 @@
+```
 #!/usr/bin/python
 
 import sqlite3
@@ -48,3 +49,5 @@ if __name__ == "__main__":
 
 	webServer.server_close()
 	print("Server stopped.")
+
+```
