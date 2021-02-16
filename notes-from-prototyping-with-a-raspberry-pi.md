@@ -52,7 +52,4 @@ sudo apt instal python3-pip
 
 pip3 install paho-mqtt
 
-
-
-
-
+`scp pi@10.0.0.129:program.py Desktop`
